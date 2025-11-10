@@ -1,0 +1,5 @@
+@import "tailwindcss";
+/* Hide scrollbar for WebKit browsers */
+#right::-webkit-scrollbar {
+  display: none;
+}
